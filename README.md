@@ -1,23 +1,24 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-header-dark.svg" />
-  <img src="assets/portfolio-header-light.svg" width="100%" alt="Mohammad Shazil Moin — Full-stack developer building thoughtful interfaces and reliable backends." />
-</picture>
+# Mohammad Shazil Moin
 
-[**Explore my portfolio**](https://my-portfolio-three-brown-13.vercel.app/) · [Resume PDF](https://my-portfolio-three-brown-13.vercel.app/shazil-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/shazil81) · [Email](mailto:mohammadshazilmoin@gmail.com)
+**Full-stack developer · React & Django · Patna, India**
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-873E52?style=for-the-badge)](https://my-portfolio-three-brown-13.vercel.app/)
+
+[Resume PDF](https://my-portfolio-three-brown-13.vercel.app/shazil-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/shazil81) · [Email](mailto:mohammadshazilmoin@gmail.com)
 
 I build end-to-end applications with **React and Django**, focusing on reliable APIs, database transactions, background processing, and responsive interfaces.
 
 ## Selected work
 
-### 01 / SprintLens
+### SprintLens
 
 A **team-delivery workspace** for **tasks, sprints, blockers**, and **two-way reviews**.
 
-[![SprintLens application preview](https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/work/sprintlens-2-cropped.webp)](https://sprintlens-kohl.vercel.app/)
-
-React · TypeScript · Django REST Framework · PostgreSQL · Redis · Celery · Gemini API
-
 [**Live demo**](https://sprintlens-kohl.vercel.app/) · [Source code](https://github.com/Shazil81/SprintLens)
+
+<sub>React · TypeScript · Django REST Framework · PostgreSQL · Redis · Celery · Gemini API</sub>
+
+<a href="https://sprintlens-kohl.vercel.app/"><img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/work/sprintlens-2-cropped.webp" alt="SprintLens application preview" width="420" /></a>
 
 <details>
 <summary>Engineering highlights</summary>
@@ -29,15 +30,15 @@ React · TypeScript · Django REST Framework · PostgreSQL · Redis · Celery ·
 
 </details>
 
-### 02 / Railwise
+### Railwise
 
 A **railway booking application** with **segment-aware seat allocation**, **verified payments**, and **recoverable cancellations and refunds**.
 
-[![Railwise application preview](https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/work/railwise-home.jpg)](https://railwise-phi.vercel.app/)
-
-React · TypeScript · Django REST Framework · PostgreSQL · Redis · Celery · Razorpay
-
 [**Live demo**](https://railwise-phi.vercel.app/) · [Source code](https://github.com/Shazil81/Railwise)
+
+<sub>React · TypeScript · Django REST Framework · PostgreSQL · Redis · Celery · Razorpay</sub>
+
+<a href="https://railwise-phi.vercel.app/"><img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/work/railwise-home.jpg" alt="Railwise application preview" width="420" /></a>
 
 <details>
 <summary>Engineering highlights</summary>
@@ -49,15 +50,15 @@ React · TypeScript · Django REST Framework · PostgreSQL · Redis · Celery ·
 
 </details>
 
-### 03 / FlashSale
+### FlashSale
 
 A **full-stack ecommerce application** with **customer, administrator, and delivery-partner workflows**.
 
-[![FlashSale application preview](https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/work/flashsale-1-cropped.webp)](https://flash-sale-ecommerce.vercel.app/)
-
-React · Django REST Framework · PostgreSQL · Redis · Razorpay
-
 [**Live demo**](https://flash-sale-ecommerce.vercel.app/) · [Source code](https://github.com/Shazil81/flash-sale-ecommerce)
+
+<sub>React · Django REST Framework · PostgreSQL · Redis · Razorpay</sub>
+
+<a href="https://flash-sale-ecommerce.vercel.app/"><img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/work/flashsale-1-cropped.webp" alt="FlashSale application preview" width="420" /></a>
 
 <details>
 <summary>Engineering highlights</summary>
@@ -73,31 +74,21 @@ React · Django REST Framework · PostgreSQL · Redis · Razorpay
 
 **Frontend**
 
-<img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/html5-original.svg" height="28" alt="HTML5" title="HTML5" /> <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/css3-original.svg" height="28" alt="CSS3" title="CSS3" /> <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/javascript-original.svg" height="28" alt="JavaScript" title="JavaScript" /> <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/Typescript.svg" height="28" alt="TypeScript" title="TypeScript" /> <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/react-original.svg" height="28" alt="React" title="React" /> <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/redux.svg" height="28" alt="Redux" title="Redux" /> <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/bootstrap-original.svg" height="28" alt="Bootstrap" title="Bootstrap" /> <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/tailwindcss-original.svg" height="28" alt="Tailwind CSS" title="Tailwind CSS" />
-
 HTML5 · CSS3 · JavaScript · TypeScript · React · Redux · Bootstrap · Tailwind CSS
 
 **Backend**
-
-<img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/python-original.svg" height="28" alt="Python" title="Python" /> <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/django.svg" height="28" alt="Django" title="Django" /> <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/rest.png" height="28" alt="Django REST Framework" title="Django REST Framework" /> <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/celery.svg" height="28" alt="Celery" title="Celery" />
 
 Python · Django · Django REST Framework · Celery
 
 **Databases & Cache**
 
-<img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/postgresql-original.svg" height="28" alt="PostgreSQL" title="PostgreSQL" /> <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/mysql-original.svg" height="28" alt="MySQL" title="MySQL" /> <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/redis-original.svg" height="28" alt="Redis" title="Redis" />
-
 PostgreSQL · MySQL · Redis
 
 **Tools & DevOps**
 
-<img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/git-original.svg" height="28" alt="Git" title="Git" /> <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/github-original.svg" height="28" alt="GitHub" title="GitHub" /> <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/docker-original.svg" height="28" alt="Docker" title="Docker" /> <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/kubernetes.svg" height="28" alt="Kubernetes" title="Kubernetes" /> <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/vite.svg" height="28" alt="Vite" title="Vite" /> <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/postman-original.svg" height="28" alt="Postman" title="Postman" />
-
 Git · GitHub · Docker · Kubernetes · Vite · Postman
 
 **Integrations**
-
-<img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/razorpay.svg" height="28" alt="Razorpay" title="Razorpay" /> <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/gemini.svg" height="28" alt="Gemini API" title="Gemini API" /> <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/jwt.svg" height="28" alt="JWT" title="JWT" />
 
 Razorpay · Gemini API · JWT
 
@@ -114,5 +105,3 @@ Razorpay · Gemini API · JWT
 Have an opportunity, a project, or an interesting problem? [Get in touch](mailto:mohammadshazilmoin@gmail.com).
 
 [Visit the interactive canvas](https://my-portfolio-three-brown-13.vercel.app/canvas) · [Browse all repositories](https://github.com/Shazil81?tab=repositories)
-
-<sub>Technology logos: Devicon and their respective owners.</sub>
