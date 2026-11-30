@@ -101,11 +101,10 @@ Razorpay, Gemini API, JWT
 ## About me
 
 - Based in **Patna, India**.
-- **M.Tech, Information Technology (Courseware Engineering)** â€” Jadavpur University, 2026â€“2028.
-- **B.Tech, Computer Science & Engineering (Data Science)** â€” Brainware University, 2021â€“2025.
-- **Django Development Intern** â€” Webguru Infosystems Pvt. Ltd., Kolkata, November 2024â€“January 2025.
-- Problem solving: [LeetCode](https://leetcode.com/u/Shazil81/) Â· [GeeksforGeeks](https://www.geeksforgeeks.org/profile/msmoin)
-
+- **M.Tech, Information Technology (Courseware Engineering)** - Jadavpur University, 2026-2028.
+- **B.Tech, Computer Science & Engineering (Data Science)** - Brainware University, 2021-2025.
+- **Django Development Intern** - Webguru Infosystems Pvt. Ltd., Kolkata, November 2024-January 2025.
+- Problem solving - [LeetCode](https://leetcode.com/u/Shazil81/) / [GeeksforGeeks](https://www.geeksforgeeks.org/profile/msmoin)
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/connect-dark.svg" /><img src="assets/connect-light.svg" width="100%" alt="Let’s build something. Email Mohammad Shazil Moin." /></picture>
 
