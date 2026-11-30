@@ -99,7 +99,7 @@ A **full-stack ecommerce application** with customer, administrator, and deliver
 
 ### Development & deployment
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" height="32" width="32" alt="GitHub Actions" title="GitHub Actions" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" height="32" width="32" alt="Vercel" title="Vercel" /> &nbsp; <img src="https://cdn.simpleicons.org/render/873E52" height="32" width="32" alt="Render" title="Render" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/docker-original.svg" height="32" width="32" alt="Docker Compose" title="Docker Compose" />
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" height="32" width="32" alt="GitHub Actions" title="GitHub Actions" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" height="32" width="32" alt="Vercel" title="Vercel" /> &nbsp; <img src="https://cdn.simpleicons.org/render/873E52" height="32" width="32" alt="Render" title="Render" /> &nbsp; <img src="https://cdn.simpleicons.org/neon/873E52" height="32" width="32" alt="Neon" title="Neon" /> &nbsp; <img src="https://cdn.simpleicons.org/upstash/873E52" height="32" width="32" alt="Upstash" title="Upstash" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/docker-original.svg" height="32" width="32" alt="Docker Compose" title="Docker Compose" />
 
 ### Additional skills from my resume
 
