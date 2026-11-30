@@ -50,7 +50,7 @@ A **railway booking application** with **segment-aware seat allocation**, **veri
 
 </details>
 
-<a href="https://github.com/Shazil81/flash-sale-ecommerce"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-flashsale-dark.svg" /><img src="assets/project-flashsale-light.svg" width="100%" alt="FlashSale — Shopping, payments, and delivery — connected." /></picture></a>
+<a href="https://github.com/Shazil81/flash-sale-ecommerce"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shazil81/Shazil81/c6b1172/assets/project-flashsale-dark.svg" /><img src="https://raw.githubusercontent.com/Shazil81/Shazil81/c6b1172/assets/project-flashsale-light.svg" width="100%" alt="FlashSale — Shopping, payments, and delivery — connected." /></picture></a>
 
 A **full-stack ecommerce application** with customer, administrator, and delivery-partner workflows. **Prevents stock overselling** by serializing competing fulfilment transactions with **PostgreSQL row locks**, rechecking stock under the lock, and committing orders and stock deductions atomically.
 
@@ -114,6 +114,6 @@ Solved count comes from the same public API as my portfolio Canvas. Cached updat
   Gained hands-on Django development experience through guided backend practice, application structure, debugging, and problem solving.
 - Problem solving - [LeetCode](https://leetcode.com/u/Shazil81/) / [GeeksforGeeks](https://www.geeksforgeeks.org/profile/msmoin)
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/connect-dark.svg" /><img src="assets/connect-light.svg" width="100%" alt="Let’s build something. Email Mohammad Shazil Moin." /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shazil81/Shazil81/c6b1172/assets/connect-dark.svg" /><img src="https://raw.githubusercontent.com/Shazil81/Shazil81/c6b1172/assets/connect-light.svg" width="100%" alt="Let’s build something. Email Mohammad Shazil Moin." /></picture>
 
 [Email](mailto:mohammadshazilmoin@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shazil81) · [LeetCode](https://leetcode.com/u/Shazil81/) · [GeeksforGeeks](https://www.geeksforgeeks.org/profile/msmoin)
