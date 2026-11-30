@@ -16,7 +16,7 @@ A **team-delivery workspace** for **tasks, sprints, blockers**, and **two-way re
 
 [**Live demo**](https://sprintlens-kohl.vercel.app/) · [Source code](https://github.com/Shazil81/SprintLens) · [Case study](https://my-portfolio-three-brown-13.vercel.app/work/sprintlens)
 
-<a href="https://sprintlens-kohl.vercel.app/"><img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/work/sprintlens-2-cropped.webp" width="100%" alt="SprintLens application screenshot" /></a>
+<a href="https://sprintlens-kohl.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/sprintlens-preview-still.png" /><img src="assets/sprintlens-preview.gif" width="100%" alt="Sprintlens screenshot slideshow showing the application screens" /></picture></a>
 
 <details>
 <summary>Architecture and engineering</summary>
@@ -36,7 +36,7 @@ A **railway booking application** with **segment-aware seat allocation**, **veri
 
 [**Live demo**](https://railwise-phi.vercel.app/) · [Source code](https://github.com/Shazil81/Railwise) · [Case study](https://my-portfolio-three-brown-13.vercel.app/work/railwise)
 
-<a href="https://railwise-phi.vercel.app/"><img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/work/railwise-home.jpg" width="100%" alt="Railwise application screenshot" /></a>
+<a href="https://railwise-phi.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/railwise-preview-still.png" /><img src="assets/railwise-preview.gif" width="100%" alt="Railwise screenshot slideshow showing the application screens" /></picture></a>
 
 <details>
 <summary>Architecture and engineering</summary>
@@ -56,7 +56,7 @@ A **full-stack ecommerce application** with customer, administrator, and deliver
 
 [**Live demo**](https://flash-sale-ecommerce.vercel.app/) · [Source code](https://github.com/Shazil81/flash-sale-ecommerce) · [Case study](https://my-portfolio-three-brown-13.vercel.app/work/flashsale)
 
-<a href="https://flash-sale-ecommerce.vercel.app/"><img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/work/flashsale-1-cropped.webp" width="100%" alt="FlashSale application screenshot" /></a>
+<a href="https://flash-sale-ecommerce.vercel.app/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/flashsale-preview-still.png" /><img src="assets/flashsale-preview.gif" width="100%" alt="Flashsale screenshot slideshow showing the application screens" /></picture></a>
 
 <details>
 <summary>Architecture and engineering</summary>
@@ -102,6 +102,8 @@ A **full-stack ecommerce application** with customer, administrator, and deliver
 ## Problem solving
 
 [![Live LeetCode solved count](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmy-portfolio-three-brown-13.vercel.app%2Fapi%2Fleetcode&query=%24.total&label=LeetCode%20solved&color=873E52&style=for-the-badge&cacheSeconds=3600)](https://leetcode.com/u/Shazil81/)
+
+[![Easy solved](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmy-portfolio-three-brown-13.vercel.app%2Fapi%2Fleetcode&query=%24.breakdown%5B0%5D.solved&label=Easy&color=5C7057&style=flat-square&cacheSeconds=3600)](https://leetcode.com/u/Shazil81/) [![Medium solved](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmy-portfolio-three-brown-13.vercel.app%2Fapi%2Fleetcode&query=%24.breakdown%5B1%5D.solved&label=Medium&color=873E52&style=flat-square&cacheSeconds=3600)](https://leetcode.com/u/Shazil81/) [![Hard solved](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fmy-portfolio-three-brown-13.vercel.app%2Fapi%2Fleetcode&query=%24.breakdown%5B2%5D.solved&label=Hard&color=A74141&style=flat-square&cacheSeconds=3600)](https://leetcode.com/u/Shazil81/)
 
 Solved count comes from the same public API as my portfolio Canvas. Cached updates may take about an hour to appear.
 
