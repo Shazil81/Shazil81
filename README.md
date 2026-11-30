@@ -75,7 +75,7 @@ A **full-stack ecommerce application** with customer, administrator, and deliver
 
 ### Frontend
 
-<img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/html5-original.svg" height="32" width="32" alt="HTML5" title="HTML5" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/css3-original.svg" height="32" width="32" alt="CSS3" title="CSS3" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/javascript-original.svg" height="32" width="32" alt="JavaScript" title="JavaScript" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/Typescript.svg" height="32" width="32" alt="TypeScript" title="TypeScript" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/react-original.svg" height="32" width="32" alt="React" title="React" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/bootstrap-original.svg" height="32" width="32" alt="Bootstrap" title="Bootstrap" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/tailwindcss-original.svg" height="32" width="32" alt="Tailwind CSS" title="Tailwind CSS" />
+<img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/html5-original.svg" height="32" width="32" alt="HTML5" title="HTML5" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/css3-original.svg" height="32" width="32" alt="CSS3" title="CSS3" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/javascript-original.svg" height="32" width="32" alt="JavaScript" title="JavaScript" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/Typescript.svg" height="32" width="32" alt="TypeScript" title="TypeScript" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/react-original.svg" height="32" width="32" alt="React" title="React" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/bootstrap-original.svg" height="32" width="32" alt="Bootstrap" title="Bootstrap" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/tailwindcss-original.svg" height="32" width="32" alt="Tailwind CSS" title="Tailwind CSS" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/redux.svg" height="32" width="32" alt="Redux" title="Redux" />
 
 ### Backend
 
@@ -83,7 +83,7 @@ A **full-stack ecommerce application** with customer, administrator, and deliver
 
 ### Databases & Cache
 
-<img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/postgresql-original.svg" height="32" width="32" alt="PostgreSQL" title="PostgreSQL" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/redis-original.svg" height="32" width="32" alt="Redis" title="Redis" />
+<img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/postgresql-original.svg" height="32" width="32" alt="PostgreSQL" title="PostgreSQL" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/redis-original.svg" height="32" width="32" alt="Redis" title="Redis" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/mysql-original.svg" height="32" width="32" alt="MySQL" title="MySQL" />
 
 ### Tools & DevOps
 
@@ -93,17 +93,9 @@ A **full-stack ecommerce application** with customer, administrator, and deliver
 
 <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/razorpay.svg" height="32" width="32" alt="Razorpay" title="Razorpay" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/gemini.svg" height="32" width="32" alt="Gemini API" title="Gemini API" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/jwt.svg" height="32" width="32" alt="JWT" title="JWT" />
 
-### Languages
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="32" width="32" alt="Java" title="Java" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="32" width="32" alt="C" title="C" />
-
 ### Development & deployment
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" height="32" width="32" alt="GitHub Actions" title="GitHub Actions" /> &nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vercel/vercel-original.svg" height="32" width="32" alt="Vercel" title="Vercel" /> &nbsp; <img src="https://cdn.simpleicons.org/render/873E52" height="32" width="32" alt="Render" title="Render" /> &nbsp; <img src="https://cdn.simpleicons.org/neon/873E52" height="32" width="32" alt="Neon" title="Neon" /> &nbsp; <img src="https://cdn.simpleicons.org/upstash/873E52" height="32" width="32" alt="Upstash" title="Upstash" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/docker-original.svg" height="32" width="32" alt="Docker Compose" title="Docker Compose" />
-
-### Additional skills from my resume
-
-<img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/redux.svg" height="32" width="32" alt="Redux" title="Redux" /> &nbsp; <img src="https://raw.githubusercontent.com/Shazil81/My-Portfolio/main/public/logos/mysql-original.svg" height="32" width="32" alt="MySQL" title="MySQL" />
 
 **Backend expertise** - SQL, REST API development, JWT authentication, database transactions, background jobs, payment verification, and webhook integration.
 
